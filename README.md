@@ -1,4 +1,4 @@
-# 📘 JOOAL Developer Documentation
+# Documentation
 
 **Version:** v1.0.0  
 **Author:** Favour Adjenuvurhe  
