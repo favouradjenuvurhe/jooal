@@ -1,6 +1,6 @@
 # 📘 JOOAL Developer Documentation
 
-**Version:** v0.1.0  
+**Version:** v1.0.0  
 **Author:** Favour Adjenuvurhe  
 **Framework:** JOOAL — *Just One Optimized Abstraction Language*
 
